@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Users Features</title>
+  </head>
+  <body>
+    <div class="formF">
+    <select id="Users-names" style="text-align: center;" onchange="showFeaturesMenu()">
+      <option value="">--Choose--</option>
+      <option value="aly">Aly</option>
+      <option value="mohamed">Mohamed</option>
+      <option value="heba">Heba</option>
+      <option value="omr">Omr</option>
+    </select>
+    <select id="Users-features" style="text-align: center; display: none;">
+      <option value="">--Choose--</option>
+      <option value="email">E-mail</option>
+      <option value="phoneNumber">Phone Number</option>
+      <option value="pass">Password</option>
+      <option value="birth">Birth Year</option>
+    </select>
+    <button onclick="FoundInfo()">Show Feature</button>
+    <p id="Featureshow">من فضلك اختر الاسم والميزة</p></div>
+    <script src="main.js"></script>
+  </body>
+</html>
